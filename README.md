@@ -6,3 +6,9 @@ Predicts insurance costs based on user details.<br>
 User-friendly interface for input and results display.<br>
 Built using Python, Flask, and Machine Learning.<br>
 Model trained with scikit-learn regression techniques.<br>
+⚙️ Technologies Used<br>
+Python<br>
+Flask<br>
+Pandas, NumPy<br>
+scikit-learn<br>
+HTML, CSS<br>
